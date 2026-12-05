@@ -1,0 +1,1178 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>耕了审子的肥田_乡村耕地题材短视频_农田纪实与农事短剧</title>
+<meta name="description" content="耕了审子的肥田是一个聚焦乡村耕地与农事生活的视频品牌，收录农田纪实短片、农事短剧、耕作技巧与乡村人物故事，适合关注乡村生活、农事记录与田园短剧的观众按类型挑选观看。">
+<meta name="keywords" content="农田纪实短片,乡村短剧,耕作技巧,农事记录,田园生活视频">
+<style>
+:root{
+  --soil:#4a3728;
+  --soil-deep:#2f2318;
+  --green:#4b7a3a;
+  --green-soft:#e8f0e2;
+  --wheat:#c8a24a;
+  --wheat-soft:#f7efdc;
+  --bg:#faf7f1;
+  --panel:#ffffff;
+  --line:#e3dccd;
+  --text:#2c2620;
+  --text-2:#5f564a;
+  --text-3:#8a8073;
+  --radius:12px;
+  --radius-sm:8px;
+  --shadow:0 2px 10px rgba(74,55,40,.07);
+  --shadow-lg:0 8px 28px rgba(74,55,40,.12);
+  --head-h:58px;
+  --notice-h:38px;
+  --sticky:calc(var(--head-h) + var(--notice-h));
+  --font:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:var(--font);
+  background:var(--bg);
+  color:var(--text);
+  line-height:1.7;
+  font-size:15px;
+  -webkit-font-smoothing:antialiased;
+}
+a{color:inherit;text-decoration:none;}
+img{display:block;max-width:100%;}
+h1,h2,h3,h4{margin:0;line-height:1.35;font-weight:700;}
+p{margin:0;}
+ul,ol{margin:0;padding:0;list-style:none;}
+button{font-family:inherit;cursor:pointer;}
+:focus-visible{outline:2px solid var(--green);outline-offset:2px;}
+
+/* ---------- 吸顶公告条 ---------- */
+.notice-bar{
+  position:sticky;top:0;z-index:60;
+  height:var(--notice-h);
+  background:linear-gradient(90deg,var(--soil-deep),var(--soil));
+  color:#f3ead9;
+  display:flex;align-items:center;
+  font-size:13px;
+  overflow:hidden;
+}
+.notice-inner{
+  max-width:1320px;width:100%;margin:0 auto;
+  padding:0 18px;display:flex;align-items:center;gap:12px;
+}
+.notice-tag{
+  flex:none;background:var(--wheat);color:var(--soil-deep);
+  font-weight:700;font-size:11px;letter-spacing:.06em;
+  padding:2px 8px;border-radius:4px;
+}
+.notice-text{
+  white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
+}
+.notice-text b{color:#f2cf7e;font-weight:600;}
+.notice-link{flex:none;margin-left:auto;color:#f2cf7e;font-size:12px;border-bottom:1px dashed rgba(242,207,126,.6);}
+
+/* ---------- 页头 ---------- */
+.site-head{
+  position:sticky;top:var(--notice-h);z-index:55;
+  background:rgba(250,247,241,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+  height:var(--head-h);
+}
+.head-inner{
+  max-width:1320px;margin:0 auto;height:100%;
+  padding:0 18px;display:flex;align-items:center;gap:22px;
+}
+.brand{display:flex;align-items:center;gap:10px;flex:none;}
+.brand-mark{width:34px;height:34px;flex:none;}
+.brand-text{display:flex;flex-direction:column;line-height:1.15;}
+.brand-name{font-size:16px;font-weight:800;letter-spacing:.02em;color:var(--soil-deep);}
+.brand-sub{font-size:10px;color:var(--text-3);letter-spacing:.16em;}
+.main-nav{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;}
+.main-nav::-webkit-scrollbar{display:none;}
+.main-nav a{
+  flex:none;padding:6px 11px;border-radius:8px;
+  font-size:13.5px;color:var(--text-2);white-space:nowrap;
+  transition:.18s;
+}
+.main-nav a:hover{background:var(--green-soft);color:var(--green);}
+.head-actions{margin-left:auto;display:flex;align-items:center;gap:10px;flex:none;}
+.search-box{display:flex;align-items:center;gap:6px;background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:4px 6px 4px 12px;}
+.search-box input{
+  border:0;outline:0;background:transparent;font-size:13px;width:118px;color:var(--text);
+}
+.search-box input::placeholder{color:var(--text-3);}
+.search-box button{
+  border:0;background:var(--green);color:#fff;font-size:12px;
+  padding:4px 11px;border-radius:14px;
+}
+.btn-ghost{
+  font-size:13px;padding:6px 13px;border-radius:8px;
+  border:1px solid var(--line);background:var(--panel);color:var(--text-2);
+}
+.btn-ghost:hover{border-color:var(--green);color:var(--green);}
+
+/* ---------- 容器/布局 ---------- */
+.wrap{max-width:1320px;margin:0 auto;padding:0 18px;}
+.layout{
+  display:grid;
+  grid-template-columns:176px minmax(0,1fr) 252px;
+  gap:26px;
+  padding:26px 0 10px;
+  align-items:start;
+}
+.channel-col{position:sticky;top:calc(var(--sticky) + 16px);}
+.aside-col{position:sticky;top:calc(var(--sticky) + 16px);}
+section[id],div[id].anchor{scroll-margin-top:calc(var(--sticky) + 14px);}
+
+/* ---------- 左频道栏 ---------- */
+.panel{
+  background:var(--panel);
+  border:1px solid var(--line);
+  border-radius:var(--radius);
+  box-shadow:var(--shadow);
+}
+.channel-panel{padding:14px 12px;}
+.panel-title{
+  font-size:12px;letter-spacing:.14em;color:var(--text-3);
+  font-weight:700;margin-bottom:10px;padding-left:4px;
+}
+.channel-list li+li{margin-top:2px;}
+.channel-list a{
+  display:flex;align-items:center;justify-content:space-between;
+  padding:7px 9px;border-radius:7px;font-size:13.5px;color:var(--text-2);
+  transition:.16s;
+}
+.channel-list a:hover{background:var(--wheat-soft);color:var(--soil);}
+.channel-list a span.cnt{font-size:11px;color:var(--text-3);}
+.channel-list a.active{background:var(--green-soft);color:var(--green);font-weight:600;}
+
+/* ---------- 首屏 ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(135deg,#f4efe2 0%,#e9f0e0 60%,#f7f0dd 100%);
+  border-bottom:1px solid var(--line);
+}
+.hero-inner{
+  max-width:1320px;margin:0 auto;padding:44px 18px 40px;
+  display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);
+  gap:36px;align-items:center;
+}
+.hero-eyebrow{
+  display:inline-flex;align-items:center;gap:8px;
+  font-size:12px;letter-spacing:.14em;color:var(--green);
+  background:rgba(75,122,58,.1);border:1px solid rgba(75,122,58,.22);
+  padding:4px 12px;border-radius:20px;font-weight:600;margin-bottom:16px;
+}
+.hero h1{
+  font-size:clamp(28px,4.2vw,44px);
+  color:var(--soil-deep);letter-spacing:.02em;
+  line-height:1.22;
+}
+.hero h1 em{
+  font-style:normal;color:var(--green);
+  background:linear-gradient(180deg,transparent 62%,rgba(200,162,74,.42) 62%);
+}
+.hero-desc{
+  margin-top:16px;font-size:15px;color:var(--text-2);max-width:520px;
+}
+.hero-meta{
+  margin-top:22px;display:flex;flex-wrap:wrap;gap:10px;
+}
+.hero-meta .pill{
+  font-size:12.5px;background:var(--panel);border:1px solid var(--line);
+  padding:5px 12px;border-radius:20px;color:var(--text-2);
+}
+.hero-cta{margin-top:26px;display:flex;flex-wrap:wrap;gap:12px;}
+.btn-primary{
+  display:inline-flex;align-items:center;gap:8px;
+  background:var(--green);color:#fff;font-size:14px;font-weight:600;
+  padding:11px 22px;border-radius:24px;border:0;
+  box-shadow:0 6px 18px rgba(75,122,58,.28);transition:.2s;
+}
+.btn-primary:hover{background:#3f6930;transform:translateY(-1px);}
+.btn-outline{
+  display:inline-flex;align-items:center;gap:8px;
+  background:transparent;color:var(--soil);
+  font-size:14px;font-weight:600;padding:11px 22px;border-radius:24px;
+  border:1.5px solid var(--soil);transition:.2s;
+}
+.btn-outline:hover{background:var(--soil);color:#f7efdc;}
+.hero-visual{position:relative;min-height:280px;display:flex;align-items:center;justify-content:center;}
+.hero-visual svg{width:100%;height:auto;max-width:460px;}
+.hero-badge{
+  position:absolute;right:2%;bottom:6%;
+  background:var(--panel);border:1px solid var(--line);border-radius:10px;
+  padding:9px 14px;box-shadow:var(--shadow-lg);font-size:12px;color:var(--text-2);
+}
+.hero-badge b{display:block;font-size:19px;color:var(--green);line-height:1.2;}
+
+/* ---------- 通用板块 ---------- */
+.block{margin-bottom:26px;}
+.block-head{
+  display:flex;align-items:flex-end;justify-content:space-between;
+  gap:14px;margin-bottom:14px;
+}
+.block-head h2{
+  font-size:19px;color:var(--soil-deep);position:relative;padding-left:13px;
+}
+.block-head h2::before{
+  content:"";position:absolute;left:0;top:5px;bottom:5px;width:4px;
+  border-radius:2px;background:linear-gradient(180deg,var(--green),var(--wheat));
+}
+.block-head .lead{font-size:12.5px;color:var(--text-3);margin-top:2px;}
+.block-more{font-size:12.5px;color:var(--green);flex:none;white-space:nowrap;}
+.block-more:hover{text-decoration:underline;}
+.pad{padding:20px 22px;}
+
+/* ---------- 概览 ---------- */
+.overview{font-size:14.5px;color:var(--text-2);}
+.overview p+p{margin-top:12px;}
+.overview strong{color:var(--soil-deep);}
+.overview .hl{color:var(--green);font-weight:600;}
+
+/* ---------- 精选卡片 ---------- */
+.card-grid{
+  display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;
+}
+.card{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;
+  transition:.2s;
+}
+.card:hover{transform:translateY(-3px);box-shadow:var(--shadow-lg);border-color:#d3c9b4;}
+.card-cover{position:relative;aspect-ratio:4/3;overflow:hidden;background:#e8e2d4;}
+.card-cover img{width:100%;height:100%;object-fit:cover;transition:.35s;}
+.card:hover .card-cover img{transform:scale(1.05);}
+.card-type{
+  position:absolute;left:9px;top:9px;font-size:11px;font-weight:700;
+  background:rgba(47,35,24,.82);color:#f7efdc;padding:3px 9px;border-radius:5px;
+  letter-spacing:.03em;
+}
+.card-hot{
+  position:absolute;right:9px;bottom:9px;font-size:11px;
+  background:rgba(200,162,74,.94);color:var(--soil-deep);
+  padding:2px 8px;border-radius:5px;font-weight:700;
+}
+.card-body{padding:13px 14px 15px;display:flex;flex-direction:column;gap:7px;flex:1;}
+.card-body h3{font-size:15px;color:var(--soil-deep);}
+.card-body .look{
+  font-size:12.5px;color:var(--text-2);line-height:1.62;flex:1;
+}
+.tag-row{display:flex;flex-wrap:wrap;gap:5px;margin-top:2px;}
+.tag{
+  font-size:11px;color:var(--green);background:var(--green-soft);
+  padding:2px 8px;border-radius:4px;
+}
+.tag.warm{color:#8a6a1e;background:var(--wheat-soft);}
+.card-foot{
+  display:flex;justify-content:space-between;align-items:center;
+  font-size:11.5px;color:var(--text-3);border-top:1px dashed var(--line);
+  padding-top:8px;margin-top:4px;
+}
+.score{color:var(--wheat);font-weight:700;font-size:13px;}
+
+/* ---------- 更新动态 ---------- */
+.update-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 20px;}
+.update-item{
+  display:flex;gap:12px;padding:11px 0;border-bottom:1px dashed var(--line);
+  align-items:flex-start;
+}
+.update-dot{
+  flex:none;width:7px;height:7px;border-radius:50%;background:var(--green);
+  margin-top:8px;box-shadow:0 0 0 3px rgba(75,122,58,.13);
+}
+.update-item .u-name{font-size:13.5px;font-weight:600;color:var(--soil-deep);}
+.update-item .u-desc{font-size:12.5px;color:var(--text-2);margin-top:1px;}
+.update-item .u-time{font-size:11px;color:var(--text-3);margin-left:auto;flex:none;padding-top:2px;}
+
+/* ---------- 分类入口 ---------- */
+.cat-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;}
+.cat-card{
+  display:block;padding:16px 14px;border-radius:var(--radius);
+  background:var(--panel);border:1px solid var(--line);
+  transition:.2s;position:relative;overflow:hidden;
+}
+.cat-card::after{
+  content:"";position:absolute;right:-18px;bottom:-18px;width:56px;height:56px;
+  border-radius:50%;background:var(--green-soft);opacity:.7;
+}
+.cat-card:hover{border-color:var(--green);transform:translateY(-2px);}
+.cat-card .c-name{font-size:14.5px;font-weight:700;color:var(--soil-deep);position:relative;}
+.cat-card .c-desc{font-size:11.5px;color:var(--text-3);margin-top:4px;position:relative;}
+.cat-card .c-num{font-size:11px;color:var(--green);margin-top:8px;font-weight:600;position:relative;}
+
+/* ---------- 深度解析 ---------- */
+.article-body{font-size:14.5px;color:var(--text-2);max-width:760px;}
+.article-body h3{
+  font-size:16px;color:var(--soil-deep);margin:20px 0 8px;
+  padding-left:10px;border-left:3px solid var(--wheat);
+}
+.article-body h3:first-child{margin-top:0;}
+.article-body p+p{margin-top:9px;}
+.article-body ul{margin:9px 0 4px;padding-left:2px;}
+.article-body li{
+  position:relative;padding-left:16px;font-size:14px;margin-bottom:5px;
+}
+.article-body li::before{
+  content:"";position:absolute;left:2px;top:10px;width:5px;height:5px;
+  border-radius:50%;background:var(--green);
+}
+.article-body b{color:var(--soil-deep);}
+
+/* ---------- 体验指南 ---------- */
+.steps{counter-reset:step;display:grid;gap:12px;}
+.step{
+  display:flex;gap:14px;background:var(--panel);border:1px solid var(--line);
+  border-radius:var(--radius);padding:15px 17px;align-items:flex-start;
+}
+.step-num{
+  flex:none;width:30px;height:30px;border-radius:8px;
+  background:linear-gradient(135deg,var(--green),#6a9a52);color:#fff;
+  display:flex;align-items:center;justify-content:center;
+  font-weight:800;font-size:14px;
+}
+.step h4{font-size:14.5px;color:var(--soil-deep);margin-bottom:3px;}
+.step p{font-size:13px;color:var(--text-2);}
+
+/* ---------- FAQ ---------- */
+.faq-item{border:1px solid var(--line);border-radius:var(--radius-sm);background:var(--panel);margin-bottom:9px;overflow:hidden;}
+.faq-item summary{
+  list-style:none;cursor:pointer;padding:13px 16px;font-size:14px;font-weight:600;
+  color:var(--soil-deep);display:flex;justify-content:space-between;gap:12px;align-items:center;
+}
+.faq-item summary::-webkit-details-marker{display:none;}
+.faq-item summary::after{
+  content:"+";font-size:17px;color:var(--green);font-weight:400;line-height:1;flex:none;
+  transition:.2s;
+}
+.faq-item[open] summary::after{transform:rotate(45deg);}
+.faq-item[open] summary{background:var(--wheat-soft);}
+.faq-body{padding:0 16px 14px;font-size:13.5px;color:var(--text-2);}
+
+/* ---------- 评论 ---------- */
+.comment-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;}
+.comment{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius-sm);
+  padding:12px 14px;
+}
+.comment-head{display:flex;align-items:center;gap:8px;margin-bottom:5px;}
+.avatar{
+  width:26px;height:26px;border-radius:50%;flex:none;
+  display:flex;align-items:center;justify-content:center;
+  font-size:11px;font-weight:700;color:#fff;background:var(--green);
+}
+.avatar.a2{background:var(--wheat);color:var(--soil-deep);}
+.avatar.a3{background:#7a6a4b;}
+.avatar.a4{background:#5f8a7a;}
+.c-name{font-size:12.5px;font-weight:600;color:var(--soil-deep);}
+.c-time{font-size:10.5px;color:var(--text-3);margin-left:auto;}
+.comment p{font-size:12.5px;color:var(--text-2);line-height:1.65;}
+
+/* ---------- 资讯 ---------- */
+.news-list{display:grid;gap:10px;}
+.news-item{
+  display:flex;gap:14px;background:var(--panel);border:1px solid var(--line);
+  border-radius:var(--radius);padding:12px;transition:.18s;
+}
+.news-item:hover{border-color:#d3c9b4;box-shadow:var(--shadow);}
+.news-thumb{flex:none;width:104px;height:74px;border-radius:8px;overflow:hidden;background:#e8e2d4;}
+.news-thumb img{width:100%;height:100%;object-fit:cover;}
+.news-body{min-width:0;}
+.news-body h4{font-size:14px;color:var(--soil-deep);margin-bottom:3px;}
+.news-body .n-sum{font-size:12.5px;color:var(--text-2);line-height:1.6;}
+.news-date{font-size:11px;color:var(--text-3);margin-top:5px;}
+
+/* ---------- 相关推荐标签 ---------- */
+.rec-tags{display:flex;flex-wrap:wrap;gap:8px;}
+.rec-tags a{
+  font-size:13px;background:var(--panel);border:1px solid var(--line);
+  padding:7px 14px;border-radius:20px;color:var(--text-2);transition:.18s;
+}
+.rec-tags a:hover{border-color:var(--green);color:var(--green);background:var(--green-soft);}
+
+/* ---------- 榜单 ---------- */
+.rank-list{counter-reset:rank;display:grid;gap:0;}
+.rank-item{
+  counter-increment:rank;display:flex;align-items:center;gap:12px;
+  padding:11px 0;border-bottom:1px dashed var(--line);
+}
+.rank-item:last-child{border-bottom:0;}
+.rank-item::before{
+  content:counter(rank);flex:none;width:22px;height:22px;border-radius:6px;
+  background:var(--wheat-soft);color:#8a6a1e;font-weight:800;font-size:12px;
+  display:flex;align-items:center;justify-content:center;
+}
+.rank-item:nth-child(-n+3)::before{background:var(--green);color:#fff;}
+.rank-name{font-size:13.5px;font-weight:600;color:var(--soil-deep);}
+.rank-type{font-size:11px;color:var(--text-3);margin-left:auto;flex:none;}
+.rank-val{font-size:11.5px;color:var(--green);font-weight:700;flex:none;width:48px;text-align:right;}
+
+/* ---------- 侧栏 ---------- */
+.aside-block{margin-bottom:18px;padding:15px 16px;}
+.aside-block h3{font-size:13.5px;color:var(--soil-deep);margin-bottom:11px;display:flex;align-items:center;gap:7px;}
+.aside-block h3::before{content:"";width:3px;height:13px;border-radius:2px;background:var(--green);}
+.side-list li{padding:7px 0;border-bottom:1px dashed var(--line);font-size:12.5px;}
+.side-list li:last-child{border-bottom:0;}
+.side-list .s-name{color:var(--text);font-weight:500;}
+.side-list .s-meta{color:var(--text-3);font-size:11px;margin-top:1px;}
+.side-note{font-size:11.5px;color:var(--text-3);line-height:1.7;}
+.side-stat{display:flex;justify-content:space-between;font-size:12px;padding:6px 0;color:var(--text-2);}
+.side-stat b{color:var(--green);font-size:14px;}
+
+/* ---------- 页尾 ---------- */
+.site-foot{
+  margin-top:36px;background:var(--soil-deep);color:#c9bfae;padding:38px 0 22px;
+}
+.foot-inner{max-width:1320px;margin:0 auto;padding:0 18px;}
+.foot-grid{display:grid;grid-template-columns:1.4fr repeat(3,1fr);gap:28px;}
+.foot-brand .brand-name{color:#f3ead9;}
+.foot-brand p{font-size:12.5px;color:#a89c88;margin-top:10px;line-height:1.8;max-width:280px;}
+.foot-col h4{font-size:12.5px;color:#f3ead9;letter-spacing:.08em;margin-bottom:10px;}
+.foot-col li{font-size:12.5px;padding:4px 0;color:#a89c88;}
+.foot-col a:hover{color:var(--wheat);}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.1);margin-top:28px;padding-top:16px;
+  display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;
+  font-size:11.5px;color:#8a8073;
+}
+
+/* ---------- 搜索反馈 ---------- */
+.search-feedback{
+  display:none;background:var(--wheat-soft);border:1px solid #e6d6ae;
+  border-radius:var(--radius-sm);padding:10px 14px;font-size:13px;color:#7a5f18;
+  margin-bottom:16px;
+}
+.search-feedback.show{display:block;}
+
+/* ---------- 响应式 ---------- */
+@media (max-width:1100px){
+  .layout{grid-template-columns:156px minmax(0,1fr);}
+  .aside-col{display:none;}
+  .card-grid{grid-template-columns:repeat(2,minmax(0,1fr));}
+  .cat-grid{grid-template-columns:repeat(4,minmax(0,1fr));}
+}
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:20px;padding:34px 18px 30px;}
+  .hero-visual{order:-1;min-height:190px;}
+  .hero-visual svg{max-width:340px;}
+  .hero-badge{right:6%;bottom:0;}
+  .main-nav{display:none;}
+  .head-actions{gap:8px;}
+}
+@media (max-width:860px){
+  .layout{grid-template-columns:1fr;gap:20px;}
+  .channel-col{position:static;order:-1;}
+  .channel-panel{padding:10px 12px;}
+  .channel-list{display:flex;flex-wrap:wrap;gap:6px;}
+  .channel-list li+li{margin-top:0;}
+  .channel-list a{padding:6px 11px;font-size:12.5px;background:var(--panel);border:1px solid var(--line);}
+  .channel-list a span.cnt{display:none;}
+  .foot-grid{grid-template-columns:1fr 1fr;gap:22px;}
+}
+@media (max-width:740px){
+  :root{--head-h:54px;--notice-h:34px;}
+  body{font-size:14.5px;}
+  .wrap{padding:0 14px;}
+  .head-inner{padding:0 14px;gap:12px;}
+  .brand-sub{display:none;}
+  .search-box input{width:78px;}
+  .hero-inner{padding:26px 14px 26px;}
+  .hero-visual{min-height:150px;}
+  .hero-badge{font-size:11px;padding:7px 11px;}
+  .hero-badge b{font-size:16px;}
+  .hero-cta .btn-primary,.hero-cta .btn-outline{padding:10px 18px;font-size:13.5px;}
+  .card-grid{grid-template-columns:1fr;}
+  .update-list{grid-template-columns:1fr;}
+  .cat-grid{grid-template-columns:repeat(2,minmax(0,1fr));}
+  .comment-list{grid-template-columns:1fr;}
+  .news-thumb{width:84px;height:62px;}
+  .pad{padding:16px 15px;}
+  .foot-grid{grid-template-columns:1fr;}
+  .block-head h2{font-size:17px;}
+  .article-body{font-size:14px;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<!-- 吸顶公告条 -->
+<div class="notice-bar" role="region" aria-label="站内公告">
+  <div class="notice-inner">
+    <span class="notice-tag">本周更新</span>
+    <p class="notice-text">新增 <b>12</b> 条农田纪实短片，<b>《霜降后第一场翻地》</b> 已上线；冬耕特辑 6 部短剧排期公布。</p>
+    <a class="notice-link" href="#updates">查看更新</a>
+  </div>
+</div>
+
+<!-- 吸顶页头 -->
+<header class="site-head">
+  <div class="head-inner">
+    <a class="brand" href="#top" aria-label="耕了审子的肥田 首页">
+      <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true">
+        <rect x="2" y="2" width="36" height="36" rx="9" fill="#4b7a3a"/>
+        <path d="M8 27h24" stroke="#f7efdc" stroke-width="2.4" stroke-linecap="round"/>
+        <path d="M12 27c0-6 3.5-10 8-10s8 4 8 10" fill="none" stroke="#c8a24a" stroke-width="2.4" stroke-linecap="round"/>
+        <path d="M20 17V9" stroke="#f7efdc" stroke-width="2.2" stroke-linecap="round"/>
+        <path d="M20 12c-2.6 0-4.6-1.8-4.6-4.2C17.8 7.8 20 9.6 20 12Z" fill="#c8a24a"/>
+        <path d="M20 13.4c2.4 0 4.2-1.6 4.2-3.8-2.2 0-4.2 1.6-4.2 3.8Z" fill="#e8f0e2"/>
+      </svg>
+      <span class="brand-text">
+        <span class="brand-name">耕了审子的肥田</span>
+        <span class="brand-sub">FARMLAND VIDEO</span>
+      </span>
+    </a>
+    <nav class="main-nav" aria-label="主题导航">
+      <a href="#overview">领域概览</a>
+      <a href="#featured">精选短片</a>
+      <a href="#updates">最新更新</a>
+      <a href="#categories">分类入口</a>
+      <a href="#deepdive">深度解析</a>
+      <a href="#guide">观看指南</a>
+      <a href="#faq">常见问答</a>
+      <a href="#comments">观众评论</a>
+    </nav>
+    <div class="head-actions">
+      <div class="search-box" role="search">
+        <label for="siteSearch" class="visually-hidden" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);">搜索条目</label>
+        <input id="siteSearch" type="search" placeholder="搜索条目/类型" autocomplete="off">
+        <button type="button" id="searchBtn">查找</button>
+      </div>
+      <a class="btn-ghost" href="#guide">观看指南</a>
+    </div>
+  </div>
+</header>
+
+<!-- 首屏 -->
+<section class="hero" id="top">
+  <div class="hero-inner">
+    <div class="hero-copy">
+      <span class="hero-eyebrow">乡村耕地 · 农事影像</span>
+      <h1>耕了审子的肥田</h1>
+      <p class="hero-desc">一个以农田耕作与乡村生活为核心的视频品牌。用长镜头记录翻地、育苗、灌水与收获，也用短剧讲述土地上的家庭与邻里。这里既有可跟着做的农事操作，也有能慢慢看的人情故事。</p>
+      <div class="hero-meta">
+        <span class="pill">农田纪实短片 320+</span>
+        <span class="pill">农事短剧 48 部</span>
+        <span class="pill">耕作技巧 96 条</span>
+      </div>
+      <div class="hero-cta">
+        <a class="btn-primary" href="#featured">看本周精选短片
+          <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <a class="btn-outline" href="#categories">按农事类型筛选</a>
+      </div>
+    </div>
+    <div class="hero-visual" aria-hidden="true">
+      <svg viewBox="0 0 460 320" role="img" aria-label="梯田、耕牛与远山的插画">
+        <defs>
+          <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#f7f0dd"/><stop offset="1" stop-color="#e8f0e2"/>
+          </linearGradient>
+          <linearGradient id="field1" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#7fa864"/><stop offset="1" stop-color="#4b7a3a"/>
+          </linearGradient>
+          <linearGradient id="field2" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#c8a24a"/><stop offset="1" stop-color="#a8822f"/>
+          </linearGradient>
+        </defs>
+        <rect width="460" height="320" rx="18" fill="url(#sky)"/>
+        <circle cx="368" cy="66" r="30" fill="#f2cf7e" opacity=".9"/>
+        <path d="M0 132c56-34 96-8 140-26s72-30 120-12 90-6 130 10 70 8 70 8v40H0Z" fill="#b8cba6" opacity=".85"/>
+        <path d="M0 168c70-22 110 6 168-10s96-24 150-6 92 4 142 6v40H0Z" fill="#9cb884" opacity=".9"/>
+        <path d="M0 210h460v110H0Z" fill="url(#field1)"/>
+        <path d="M0 246c90-18 140 14 220 4s120-22 240-6v76H0Z" fill="url(#field2)"/>
+        <g stroke="#f7efdc" stroke-width="2" opacity=".55" stroke-linecap="round">
+          <path d="M24 232c70-14 130 8 200 0s120-14 200-4"/>
+          <path d="M24 264c70-14 130 8 200 0s120-14 200-4"/>
+          <path d="M24 296c70-14 130 8 200 0s120-14 200-4"/>
+        </g>
+        <g transform="translate(150,150)">
+          <path d="M0 40h44l-6 22H6Z" fill="#4a3728"/>
+          <path d="M6 40V22c0-6 6-10 14-10s14 4 14 10v18" fill="#6b5237"/>
+          <path d="M20 12V2M20 2l-8 5M20 2l8 5" stroke="#f3ead9" stroke-width="2.6" stroke-linecap="round" fill="none"/>
+        </g>
+        <g fill="#f7efdc" opacity=".85">
+          <circle cx="86" cy="70" r="4"/><circle cx="118" cy="52" r="3"/><circle cx="160" cy="78" r="3.4"/>
+        </g>
+      </svg>
+      <div class="hero-badge">
+        <b>2026 冬耕季</b>
+        6 部新短剧定档
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="wrap">
+  <div class="layout">
+
+    <!-- 左频道栏 -->
+    <aside class="channel-col">
+      <div class="panel channel-panel">
+        <div class="panel-title">农事频道</div>
+        <ul class="channel-list">
+          <li><a href="#featured" class="active">翻地整地 <span class="cnt">62</span></a></li>
+          <li><a href="#featured">育苗移栽 <span class="cnt">48</span></a></li>
+          <li><a href="#featured">灌溉排水 <span class="cnt">37</span></a></li>
+          <li><a href="#featured">施肥养土 <span class="cnt">54</span></a></li>
+          <li><a href="#featured">收割晾晒 <span class="cnt">41</span></a></li>
+          <li><a href="#featured">农机操作 <span class="cnt">29</span></a></li>
+          <li><a href="#featured">乡村短剧 <span class="cnt">48</span></a></li>
+          <li><a href="#featured">人物故事 <span class="cnt">33</span></a></li>
+          <li><a href="#featured">四季农时 <span class="cnt">26</span></a></li>
+          <li><a href="#featured">节气与农谚 <span class="cnt">18</span></a></li>
+        </ul>
+      </div>
+    </aside>
+
+    <!-- 主内容 -->
+    <main>
+
+      <div class="search-feedback" id="searchFeedback" role="status" aria-live="polite"></div>
+
+      <!-- 1 领域概览 -->
+      <section class="block panel pad" id="overview">
+        <div class="block-head">
+          <div>
+            <h2>这个领域里都有什么</h2>
+            <div class="lead">从翻地到收成，从纪实到短剧</div>
+          </div>
+        </div>
+        <div class="overview">
+          <p><strong>耕了审子的肥田</strong>关注的是一条完整的农事链：土地怎么准备、种子怎么下、水怎么走、肥怎么养、收成怎么处理。围绕这条链，影像内容大体分成四类。第一类是<b>操作型纪实</b>，比如《霜降后第一场翻地》《秧田浅水层怎么控》，镜头跟着具体动作走，看完能照着做。</p>
+          <p>第二类是<b>乡村短剧</b>，把土地上的家庭关系、邻里往来、返乡与留守写成有情节的故事，像《借牛》《晒谷场的雨》都属于这一类。第三类是<b>人物与口述</b>，记录一代农人怎么判断天气、怎么挑种子。第四类是<b>农时与节气</b>，用四季轮转解释为什么某个时间必须做某件事。</p>
+          <p>当前值得关注的方向有两个：一是<span class="hl">冬耕与养土</span>，翻地深度、秸秆还田、绿肥轮作被反复讨论；二是<span class="hl">小地块农机</span>，适合几分田的微耕机、开沟器使用场景增多。想快速进入，先从操作型纪实入手，再按兴趣延伸到短剧和人物故事。</p>
+        </div>
+      </section>
+
+      <!-- 2 精选内容推荐 -->
+      <section class="block" id="featured">
+        <div class="block-head">
+          <div>
+            <h2>精选短片与短剧</h2>
+            <div class="lead">本周可看的 9 个具体条目</div>
+          </div>
+          <a class="block-more" href="#updates">按更新时间浏览 →</a>
+        </div>
+        <div class="card-grid">
+
+          <article class="card">
+            <div class="card-cover">
+              <img src="https://picsum.photos/seed/fandi-qiuqiao41/400/300" alt="霜降后第一场翻地短片封面" width="400" height="300" loading="lazy">
+              <span class="card-type">操作纪实</span>
+              <span class="card-hot">热度 9.4</span>
+            </div>
+            <div class="card-body">
+              <h3>霜降后第一场翻地</h3>
+              <p class="look">全程记录秋收后首次深翻，讲清翻地深度 25 厘米的判断依据、土块打碎的时机，以及为什么要在上冻前完成。适合准备冬耕的地块对照参考。</p>
+              <div class="tag-row"><span class="tag">深翻</span><span class="tag">冬耕</span><span class="tag warm">18 分钟</span></div>
+              <div class="card-foot"><span>2026-11-28 更新</span><span class="score">9.2</span></div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-cover">
+              <img src="https://picsum.photos/seed/jiemai-yumiao12/400/300" alt="秧田浅水层怎么控短片封面" width="400" height="300" loading="lazy">
+              <span class="card-type">育苗移栽</span>
+              <span class="card-hot">热度 8.7</span>
+            </div>
+            <div class="card-body">
+              <h3>秧田浅水层怎么控</h3>
+              <p class="look">从落谷到三叶一心，逐天演示水层从湿润到浅水的过渡。重点讲了低温天灌深水护苗、回暖后及时排水两个关键动作。</p>
+              <div class="tag-row"><span class="tag">水稻育秧</span><span class="tag">水层管理</span><span class="tag warm">22 分钟</span></div>
+              <div class="card-foot"><span>2026-11-25 更新</span><span class="score">9.0</span></div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-cover">
+              <img src="https://picsum.photos/seed/jieniu-xiju27/400/300" alt="乡村短剧《借牛》剧照" width="400" height="300" loading="lazy">
+              <span class="card-type">乡村短剧</span>
+              <span class="card-hot">热度 9.6</span>
+            </div>
+            <div class="card-body">
+              <h3>《借牛》</h3>
+              <p class="look">八集短剧，讲两户人家因一头耕牛产生的往来与误会。台词用方言，农事细节扎实，插秧、放牛、夜里的牛棚都有实拍。</p>
+              <div class="tag-row"><span class="tag">乡土剧</span><span class="tag">方言对白</span><span class="tag warm">8 集</span></div>
+              <div class="card-foot"><span>2026-11-20 完结</span><span class="score">9.4</span></div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-cover">
+              <img src="https://picsum.photos/seed/shaitang-yu33/400/300" alt="乡村短剧《晒谷场的雨》剧照" width="400" height="300" loading="lazy">
+              <span class="card-type">乡村短剧</span>
+              <span class="card-hot">热度 9.1</span>
+            </div>
+            <div class="card-body">
+              <h3>《晒谷场的雨》</h3>
+              <p class="look">一场突如其来的午后雷雨，把整个村子的晒谷场连成一片。六集短剧围绕抢收展开，节奏快，适合喜欢农忙题材的观众。</p>
+              <div class="tag-row"><span class="tag">抢收</span><span class="tag">群像</span><span class="tag warm">6 集</span></div>
+              <div class="card-foot"><span>2026-11-15 完结</span><span class="score">8.9</span></div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-cover">
+              <img src="https://picsum.photos/seed/feiliao-yangtu58/400/300" alt="秸秆还田与绿肥轮作短片封面" width="400" height="300" loading="lazy">
+              <span class="card-type">施肥养土</span>
+              <span class="card-hot">热度 8.5</span>
+            </div>
+            <div class="card-body">
+              <h3>秸秆还田与绿肥轮作</h3>
+              <p class="look">对比三块地的处理方式：直接还田、粉碎还田加腐熟剂、种一季紫云英。用一季的观察说明各自对土壤松软度的影响。</p>
+              <div class="tag-row"><span class="tag">秸秆还田</span><span class="tag">紫云英</span><span class="tag warm">26 分钟</span></div>
+              <div class="card-foot"><span>2026-11-22 更新</span><span class="score">8.8</span></div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-cover">
+              <img src="https://picsum.photos/seed/weigengji-nongji64/400/300" alt="微耕机在小地块的使用短片封面" width="400" height="300" loading="lazy">
+              <span class="card-type">农机操作</span>
+              <span class="card-hot">热度 8.2</span>
+            </div>
+            <div class="card-body">
+              <h3>微耕机在小地块怎么用</h3>
+              <p class="look">针对几分田的菜园与坡地，演示微耕机换旋耕刀、调行走速度、过田埂的方法，也讲了哪些地形不建议上机器。</p>
+              <div class="tag-row"><span class="tag">微耕机</span><span class="tag">小地块</span><span class="tag warm">15 分钟</span></div>
+              <div class="card-foot"><span>2026-11-18 更新</span><span class="score">8.6</span></div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-cover">
+              <img src="https://picsum.photos/seed/laonong-koushu71/400/300" alt="老农口述看天识雨短片封面" width="400" height="300" loading="lazy">
+              <span class="card-type">人物故事</span>
+              <span class="card-hot">热度 8.9</span>
+            </div>
+            <div class="card-body">
+              <h3>老农口述：看天识雨</h3>
+              <p class="look">七十岁的老农讲他判断降雨的几种土办法：看云脚、听蝉声、摸风向。片中同时对照了当日气象记录，哪些准、哪些不准都说了。</p>
+              <div class="tag-row"><span class="tag">口述史</span><span class="tag">农谚</span><span class="tag warm">31 分钟</span></div>
+              <div class="card-foot"><span>2026-11-12 更新</span><span class="score">9.1</span></div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-cover">
+              <img src="https://picsum.photos/seed/guanjie-shuili45/400/300" alt="田间沟渠清淤与排水短片封面" width="400" height="300" loading="lazy">
+              <span class="card-type">灌溉排水</span>
+              <span class="card-hot">热度 7.9</span>
+            </div>
+            <div class="card-body">
+              <h3>入冬前沟渠清淤与排水</h3>
+              <p class="look">讲清入冬前为什么要清一次田间沟渠、淤泥堆到哪里、排水口怎么留。片中给出了一套两人半天能完成的流程。</p>
+              <div class="tag-row"><span class="tag">清淤</span><span class="tag">田间沟渠</span><span class="tag warm">13 分钟</span></div>
+              <div class="card-foot"><span>2026-11-08 更新</span><span class="score">8.3</span></div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-cover">
+              <img src="https://picsum.photos/seed/shouge-liangshai36/400/300" alt="稻谷晾晒与入仓短片封面" width="400" height="300" loading="lazy">
+              <span class="card-type">收割晾晒</span>
+              <span class="card-hot">热度 8.4</span>
+            </div>
+            <div class="card-body">
+              <h3>稻谷晾晒到什么程度入仓</h3>
+              <p class="look">用牙咬、手搓、称重三种办法判断含水量，演示摊晒厚度与翻动频率，最后给出入仓前的简单检查清单。</p>
+              <div class="tag-row"><span class="tag">晾晒</span><span class="tag">含水量</span><span class="tag warm">17 分钟</span></div>
+              <div class="card-foot"><span>2026-11-05 更新</span><span class="score">8.7</span></div>
+            </div>
+          </article>
+
+        </div>
+      </section>
+
+      <!-- 3 最新更新 -->
+      <section class="block panel pad" id="updates">
+        <div class="block-head">
+          <div>
+            <h2>最新更新与排期</h2>
+            <div class="lead">条目上新、短剧定档、直播预告</div>
+          </div>
+        </div>
+        <div class="update-list">
+          <div class="update-item"><span class="update-dot"></span><div><div class="u-name">《霜降后第一场翻地》</div><div class="u-desc">正片上线，含翻地深度对照字幕版</div></div><span class="u-time">11-28</span></div>
+          <div class="update-item"><span class="update-dot"></span><div><div class="u-name">《冬灌的水量怎么算》</div><div class="u-desc">第 3 集已上线，讲冻前灌水时机</div></div><span class="u-time">11-27</span></div>
+          <div class="update-item"><span class="update-dot"></span><div><div class="u-name">《秧田浅水层怎么控》</div><div class="u-desc">新增低温护苗片段，时长补至 22 分钟</div></div><span class="u-time">11-25</span></div>
+          <div class="update-item"><span class="update-dot"></span><div><div class="u-name">《秸秆还田与绿肥轮作》</div><div class="u-desc">补拍紫云英翻压段落，画面重制</div></div><span class="u-time">11-22</span></div>
+          <div class="update-item"><span class="update-dot"></span><div><div class="u-name">短剧《借牛》</div><div class="u-desc">第 8 集完结，方言字幕校对完成</div></div><span class="u-time">11-20</span></div>
+          <div class="update-item"><span class="update-dot"></span><div><div class="u-name">《微耕机在小地块怎么用》</div><div class="u-desc">新增坡地作业安全提示章节</div></div><span class="u-time">11-18</span></div>
+          <div class="update-item"><span class="update-dot"></span><div><div class="u-name">短剧《晒谷场的雨》</div><div class="u-desc">全 6 集上线，附抢收时间线图解</div></div><span class="u-time">11-15</span></div>
+          <div class="update-item"><span class="update-dot"></span><div><div class="u-name">《老农口述：看天识雨》</div><div class="u-desc">加更一期，对照近三十年本地气象记录</div></div><span class="u-time">11-12</span></div>
+          <div class="update-item"><span class="update-dot"></span><div><div class="u-name">冬耕直播</div><div class="u-desc">12 月 10 日晚 19:30，田间实拍答疑</div></div><span class="u-time">预告</span></div>
+          <div class="update-item"><span class="update-dot"></span><div><div class="u-name">《入冬前沟渠清淤与排水》</div><div class="u-desc">上线，附两人半天作业流程图</div></div><span class="u-time">11-08</span></div>
+        </div>
+      </section>
+
+      <!-- 4 分类入口 -->
+      <section class="block" id="categories">
+        <div class="block-head">
+          <div>
+            <h2>按农事类型找内容</h2>
+            <div class="lead">八个可以直接点进去的类别</div>
+          </div>
+        </div>
+        <div class="cat-grid">
+          <a class="cat-card" href="#featured"><span class="c-name">翻地整地</span><span class="c-desc">深翻、打碎土块、做畦</span><span class="c-num">62 条</span></a>
+          <a class="cat-card" href="#featured"><span class="c-name">育苗移栽</span><span class="c-desc">落谷、水层、起苗定植</span><span class="c-num">48 条</span></a>
+          <a class="cat-card" href="#featured"><span class="c-name">灌溉排水</span><span class="c-desc">沟渠、水口、防涝</span><span class="c-num">37 条</span></a>
+          <a class="cat-card" href="#featured"><span class="c-name">施肥养土</span><span class="c-desc">秸秆还田、绿肥、堆肥</span><span class="c-num">54 条</span></a>
+          <a class="cat-card" href="#featured"><span class="c-name">收割晾晒</span><span class="c-desc">抢收、摊晒、入仓判断</span><span class="c-num">41 条</span></a>
+          <a class="cat-card" href="#featured"><span class="c-name">农机操作</span><span class="c-desc">微耕机、开沟器、维护</span><span class="c-num">29 条</span></a>
+          <a class="cat-card" href="#featured"><span class="c-name">乡村短剧</span><span class="c-desc">乡土故事、方言对白</span><span class="c-num">48 部</span></a>
+          <a class="cat-card" href="#featured"><span class="c-name">四季农时</span><span class="c-desc">节气、农谚、年历安排</span><span class="c-num">26 条</span></a>
+        </div>
+      </section>
+
+      <!-- 5 深度解析 -->
+      <section class="block panel pad" id="deepdive">
+        <div class="block-head">
+          <div>
+            <h2>深度解析：怎么判断这类片子值不值得看</h2>
+            <div class="lead">从操作纪实与乡村短剧两类分别说</div>
+          </div>
+        </div>
+        <div class="article-body">
+          <h3>操作型纪实：看它敢不敢讲失败</h3>
+          <p>农事操作类短片最容易犯的毛病，是把所有步骤拍得顺顺利利。但真实的翻地、育苗、施肥，失败率并不低。判断一条操作纪实是否可靠，可以先看它有没有交代<b>前提条件</b>——土壤类型、前茬作物、当时的天气。同样是深翻 25 厘米，沙土和黏土的后果完全不同。</p>
+          <p>其次看它讲不讲<b>失败经验</b>。像《秸秆还田与绿肥轮作》里专门用一段讲腐熟剂用量不足导致的返青问题，这类内容比单纯的成功展示更有参考价值。</p>
+          <h3>乡村短剧：看农事是不是背景板</h3>
+          <p>不少乡土短剧把农田当作单纯的背景，人物在田里说话，但田里的活计是假的。判断标准很简单：看剧中的农事动作是否连贯、时间是否符合农时。<b>《借牛》</b>里插秧的镜头是从运秧、抛秧到补苗连续拍完的，这就说明创作团队真的下过田。</p>
+          <ul>
+            <li>看方言是否统一，混杂几种口音往往意味着临时拼凑。</li>
+            <li>看农具是否对得上年代，七十年代的场景里出现新型微耕机会出戏。</li>
+            <li>看冲突是否来自土地本身，比如水源、地界、抢收，而不是套用城市剧的矛盾模板。</li>
+          </ul>
+          <h3>两类内容的取舍</h3>
+          <p>如果目的是自己下田操作，优先看操作纪实，并且一定要看完整版而不是剪辑片段。如果目的是放松或者了解乡村生活，乡村短剧和人物口述更合适。两类内容并不冲突，很多观众会先看短剧产生兴趣，再回头去找对应的操作片。</p>
+        </div>
+      </section>
+
+      <!-- 6 体验指南 -->
+      <section class="block" id="guide">
+        <div class="block-head">
+          <div>
+            <h2>第一次看，按这个顺序</h2>
+            <div class="lead">四步找到适合自己的一条线</div>
+          </div>
+        </div>
+        <div class="steps">
+          <div class="step"><span class="step-num">1</span><div><h4>先确定你是想看操作还是看故事</h4><p>准备动手的，直接进翻地整地、育苗移栽这两个类别；想放松的，从乡村短剧里的《借牛》开始，八集时长适中，方言有字幕。</p></div></div>
+          <div class="step"><span class="step-num">2</span><div><h4>操作类先看时长超过 15 分钟的</h4><p>短切片往往省掉了关键前提。<b>《霜降后第一场翻地》</b>18 分钟、<b>《秧田浅水层怎么控》</b>22 分钟，都属于讲得比较完整的。</p></div></div>
+          <div class="step"><span class="step-num">3</span><div><h4>按自己的地块条件筛选</h4><p>坡地、水田、菜园差别很大。先看片头交代的地形与土壤，和你家地块接近的再往下看，能省掉大量试错。</p></div></div>
+          <div class="step"><span class="step-num">4</span><div><h4>用人物口述补充经验判断</h4><p>操作片讲步骤，口述片讲判断。像看天识雨这类内容，配合当季农谚一起看，比单看操作步骤更容易形成自己的经验。</p></div></div>
+        </div>
+      </section>
+
+      <!-- 7 FAQ -->
+      <section class="block" id="faq">
+        <div class="block-head">
+          <div>
+            <h2>常见问答</h2>
+            <div class="lead">关于农事影像与短剧的具体问题</div>
+          </div>
+        </div>
+
+        <details class="faq-item" open>
+          <summary>农事操作类短片一般多久更新一次？</summary>
+          <div class="faq-body">按农时走，不按固定周更。翻地、育苗、抢收这些环节集中在特定时段，更新会密集；农闲期主要更新人物口述和短剧。目前冬耕方向每周约 2—3 条。</div>
+        </details>
+        <details class="faq-item">
+          <summary>乡村短剧和农事纪实有什么区别？</summary>
+          <div class="faq-body">纪实片以真实操作为主，镜头跟着动作走，目的是让人学会或看懂；短剧有虚构情节和人物关系，农事是故事发生的土壤。两者在拍摄上也会互相借用，短剧里的农活通常是真拍。</div>
+        </details>
+        <details class="faq-item">
+          <summary>第一次接触，从哪个条目开始看比较好？</summary>
+          <div class="faq-body">想看故事从《借牛》开始，八集、方言有字幕；想学操作从《霜降后第一场翻地》开始，它把翻地深度、土块处理和上冻前的时间窗口都讲清楚了。</div>
+        </details>
+        <details class="faq-item">
+          <summary>深翻到底要翻多深，片子里的数字能照搬吗？</summary>
+          <div class="faq-body">不能直接照搬。沙土、黏土、前茬是水稻还是旱作的，深度要求都不一样。片子里给的 25 厘米是一个参考区间，实际要看土层厚度和犁底层位置，最好先小面积试。</div>
+        </details>
+        <details class="faq-item">
+          <summary>秸秆还田和绿肥轮作哪个更适合小地块？</summary>
+          <div class="faq-body">小地块通常秸秆量不大，直接粉碎还田加少量腐熟剂更省事；如果有冬闲期，种一季紫云英再翻压，对土壤松软度改善更明显，但要考虑种子成本和播种时间。</div>
+        </details>
+        <details class="faq-item">
+          <summary>短剧里的方言听不懂怎么办？</summary>
+          <div class="faq-body">大部分短剧提供方言原声和普通话字幕两个版本，字幕按农事术语做了注释，像“打谷”“做畦”“沤肥”这类词都会单独标出。</div>
+        </details>
+      </section>
+
+      <!-- 8 评论 -->
+      <section class="block" id="comments">
+        <div class="block-head">
+          <div>
+            <h2>观众怎么说</h2>
+            <div class="lead">围绕具体条目与类型的真实反馈</div>
+          </div>
+        </div>
+        <div class="comment-list">
+          <div class="comment"><div class="comment-head"><span class="avatar">禾</span><span class="c-name">禾下乘凉</span><span class="c-time">11-28</span></div><p>《霜降后第一场翻地》里讲土块打碎的时机很实用，我家黏土地翻完一直没处理，看完才知道要等表面稍干再打。</p></div>
+          <div class="comment"><div class="comment-head"><span class="avatar a2">老</span><span class="c-name">老周种田</span><span class="c-time">11-28</span></div><p>深度 25 厘米这个数字对我们这土层浅的地块偏深，建议片头加一句因地制宜，不然新手容易照搬。</p></div>
+          <div class="comment"><div class="comment-head"><span class="avatar a3">南</span><span class="c-name">南坡三分地</span><span class="c-time">11-27</span></div><p>微耕机那期拍得实在，坡地作业的安全提示别家基本不讲，这里专门留了一段。</p></div>
+          <div class="comment"><div class="comment-head"><span class="avatar a4">小</span><span class="c-name">小满不忙</span><span class="c-time">11-26</span></div><p>《借牛》台词听着像真的在村里录的，不是配音。第八集结尾有点仓促，感觉还能再拍两集。</p></div>
+          <div class="comment"><div class="comment-head"><span class="avatar a2">田</span><span class="c-name">田埂上看云</span><span class="c-time">11-25</span></div><p>秧田水层那期补的低温护苗片段很及时，正好赶上这几天降温。</p></div>
+          <div class="comment"><div class="comment-head"><span class="avatar">稻</span><span class="c-name">稻花香里</span><span class="c-time">11-24</span></div><p>晾晒含水量那期用牙咬来判断，老一辈确实这么干，但年轻人可能更想要个仪器读数对照。</p></div>
+          <div class="comment"><div class="comment-head"><span class="avatar a3">青</span><span class="c-name">青禾记</span><span class="c-time">11-23</span></div><p>秸秆还田和绿肥轮作对比做得认真，一季的观察说不算长，但比那种只讲好处的内容可信。</p></div>
+          <div class="comment"><div class="comment-head"><span class="avatar a4">慢</span><span class="c-name">慢慢锄</span><span class="c-time">11-22</span></div><p>《晒谷场的雨》节奏有点赶，六集塞了太多人物，有几条线没交代清楚。</p></div>
+          <div class="comment"><div class="comment-head"><span class="avatar">泥</span><span class="c-name">泥腿子老李</span><span class="c-time">11-21</span></div><p>看天识雨那期最有意思，老农说的几条和我爷爷讲的一模一样，气象记录对照那段加分。</p></div>
+          <div class="comment"><div class="comment-head"><span class="avatar a2">归</span><span class="c-name">归乡青年</span><span class="c-time">11-20</span></div><p>返乡两年，靠这些操作片少走了不少弯路。希望多出点小地块的内容，大田机械对我们不适用。</p></div>
+          <div class="comment"><div class="comment-head"><span class="avatar a3">菜</span><span class="c-name">菜园西头</span><span class="c-time">11-19</span></div><p>沟渠清淤那期讲的淤泥堆放位置挺关键，以前随手堆在田边，一下雨又冲回去了。</p></div>
+          <div class="comment"><div class="comment-head"><span class="avatar a4">谷</span><span class="c-name">谷雨前后</span><span class="c-time">11-18</span></div><p>整体不错，就是有些操作片没有字幕版，家里老人看不太方便。</p></div>
+          <div class="comment"><div class="comment-head"><span class="avatar">石</span><span class="c-name">石头缝里长</span><span class="c-time">11-17</span></div><p>《借牛》里两户人家为水源吵架那段，真实得让人想起小时候村里的事。</p></div>
+          <div class="comment"><div class="comment-head"><span class="avatar a2">半</span><span class="c-name">半亩方塘</span><span class="c-time">11-16</span></div><p>入冬前排水那期时间点提醒得好，去年就是拖到上冻才想起来，沟都挖不动了。</p></div>
+          <div class="comment"><div class="comment-head"><span class="avatar a3">麦</span><span class="c-name">麦子黄时</span><span class="c-time">11-15</span></div><p>希望短剧能多拍点收麦子的场景，现在大多是水稻题材。</p></div>
+        </div>
+      </section>
+
+      <!-- 9 相关资讯 -->
+      <section class="block" id="news">
+        <div class="block-head">
+          <div>
+            <h2>相关资讯</h2>
+            <div class="lead">条目上线、排期与社区讨论焦点</div>
+          </div>
+        </div>
+        <div class="news-list">
+          <article class="news-item">
+            <div class="news-thumb"><img src="https://picsum.photos/seed/donggeng-zixun11/600/400" alt="冬耕特辑上线资讯配图" width="600" height="400" loading="lazy"></div>
+            <div class="news-body">
+              <h4>冬耕特辑六部短剧定档 12 月</h4>
+              <p class="n-sum">《冬灌》《冻土之前》《牛棚夜话》等六部短剧公布排期，集中在 12 月上旬上线，题材以冬闲期的家庭关系为主。</p>
+              <div class="news-date">2026-12-01</div>
+            </div>
+          </article>
+          <article class="news-item">
+            <div class="news-thumb"><img src="https://picsum.photos/seed/weigengji-zixun22/600/400" alt="小地块农机专题资讯配图" width="600" height="400" loading="lazy"></div>
+            <div class="news-body">
+              <h4>小地块农机专题新增 9 条实操内容</h4>
+              <p class="n-sum">微耕机、开沟器、小型喷雾器的使用与维护内容扩充，重点覆盖坡地和零散地块的作业场景。</p>
+              <div class="news-date">2026-11-29</div>
+            </div>
+          </article>
+          <article class="news-item">
+            <div class="news-thumb"><img src="https://picsum.photos/seed/nongyan-zixun33/600/400" alt="农谚口述影像计划资讯配图" width="600" height="400" loading="lazy"></div>
+            <div class="news-body">
+              <h4>农谚口述影像计划启动第二轮征集</h4>
+              <p class="n-sum">面向各地征集关于看天、辨土、选种的口述素材，入选内容将制作成长片，并在节气节点发布。</p>
+              <div class="news-date">2026-11-26</div>
+            </div>
+          </article>
+          <article class="news-item">
+            <div class="news-thumb"><img src="https://picsum.photos/seed/jieniu-zixun44/600/400" alt="《借牛》方言字幕调整资讯配图" width="600" height="400" loading="lazy"></div>
+            <div class="news-body">
+              <h4>《借牛》方言字幕完成二次校对</h4>
+              <p class="n-sum">针对观众反馈的农事术语标注问题，重新校对了插秧、放牛、沤肥相关台词，新增 40 余条注释。</p>
+              <div class="news-date">2026-11-24</div>
+            </div>
+          </article>
+          <article class="news-item">
+            <div class="news-thumb"><img src="https://picsum.photos/seed/shaitang-zixun55/600/400" alt="抢收题材短剧讨论资讯配图" width="600" height="400" loading="lazy"></div>
+            <div class="news-body">
+              <h4>抢收题材短剧引发社区讨论</h4>
+              <p class="n-sum">围绕《晒谷场的雨》中雷雨抢收的桥段，观众讨论起各地晒谷场的组织方式，评论区汇集了十多个省份的经验。</p>
+              <div class="news-date">2026-11-21</div>
+            </div>
+          </article>
+          <article class="news-item">
+            <div class="news-thumb"><img src="https://picsum.photos/seed/qingtang-zixun66/600/400" alt="沟渠清淤工具评测资讯配图" width="600" height="400" loading="lazy"></div>
+            <div class="news-body">
+              <h4>沟渠清淤工具横向对比上线</h4>
+              <p class="n-sum">铁锹、锄头、小型清淤泵三种方式在相同田块上的耗时与效果对比，附两人协作的作业流程建议。</p>
+              <div class="news-date">2026-11-09</div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- 10 相关推荐 -->
+      <section class="block panel pad" id="related">
+        <div class="block-head">
+          <div>
+            <h2>延伸方向</h2>
+            <div class="lead">从具体条目继续往下找</div>
+          </div>
+        </div>
+        <div class="rec-tags">
+          <a href="#featured">冻前灌水时机</a>
+          <a href="#featured">黏土与沙土翻地差异</a>
+          <a href="#featured">紫云英播种量</a>
+          <a href="#featured">微耕机旋耕刀更换</a>
+          <a href="#featured">稻谷含水量判断</a>
+          <a href="#featured">晒谷场防雨棚</a>
+          <a href="#featured">方言农事术语表</a>
+          <a href="#featured">返乡青年口述</a>
+        </div>
+      </section>
+
+      <!-- 11 热门榜单 -->
+      <section class="block panel pad" id="ranking">
+        <div class="block-head">
+          <div>
+            <h2>本周观看榜</h2>
+            <div class="lead">按播放与完播综合排序</div>
+          </div>
+        </div>
+        <div class="rank-list">
+          <div class="rank-item"><span class="rank-name">《借牛》第 8 集</span><span class="rank-type">乡村短剧</span><span class="rank-val">98.2</span></div>
+          <div class="rank-item"><span class="rank-name">霜降后第一场翻地</span><span class="rank-type">操作纪实</span><span class="rank-val">96.5</span></div>
+          <div class="rank-item"><span class="rank-name">《晒谷场的雨》第 4 集</span><span class="rank-type">乡村短剧</span><span class="rank-val">94.1</span></div>
+          <div class="rank-item"><span class="rank-name">秧田浅水层怎么控</span><span class="rank-type">育苗移栽</span><span class="rank-val">91.7</span></div>
+          <div class="rank-item"><span class="rank-name">老农口述：看天识雨</span><span class="rank-type">人物故事</span><span class="rank-val">90.3</span></div>
+          <div class="rank-item"><span class="rank-name">秸秆还田与绿肥轮作</span><span class="rank-type">施肥养土</span><span class="rank-val">88.6</span></div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- 右辅助栏 -->
+    <aside class="aside-col">
+      <div class="panel aside-block">
+        <h3>本周热度条目</h3>
+        <ul class="side-list">
+          <li><div class="s-name">《借牛》第 8 集</div><div class="s-meta">短剧 · 完结</div></li>
+          <li><div class="s-name">霜降后第一场翻地</div><div class="s-meta">操作纪实 · 18 分钟</div></li>
+          <li><div class="s-name">秧田浅水层怎么控</div><div class="s-meta">育苗移栽 · 22 分钟</div></li>
+          <li><div class="s-name">微耕机在小地块怎么用</div><div class="s-meta">农机操作 · 15 分钟</div></li>
+          <li><div class="s-name">老农口述：看天识雨</div><div class="s-meta">人物故事 · 31 分钟</div></li>
+        </ul>
+      </div>
+      <div class="panel aside-block">
+        <h3>栏目数据</h3>
+        <div class="side-stat"><span>纪实短片</span><b>320+</b></div>
+        <div class="side-stat"><span>乡村短剧</span><b>48 部</b></div>
+        <div class="side-stat"><span>耕作技巧</span><b>96 条</b></div>
+        <div class="side-stat"><span>口述素材</span><b>33 条</b></div>
+      </div>
+      <div class="panel aside-block">
+        <h3>关于内容</h3>
+        <p class="side-note">操作类内容均标注拍摄时间、地形与土壤条件，短剧标注方言版本。农事建议仅供对照参考，实际作业请结合本地气候与地块情况判断。</p>
+      </div>
+    </aside>
+
+  </div>
+</div>
+
+<!-- 页尾 -->
+<footer class="site-foot">
+  <div class="foot-inner">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <span class="brand-name" style="font-size:17px;font-weight:800;color:#f3ead9;">耕了审子的肥田</span>
+        <p>以农田耕作与乡村生活为核心的视频品牌，记录翻地、育苗、灌溉、养土与收成的完整过程，也用短剧讲述土地上的人情故事。</p>
+      </div>
+      <div class="foot-col">
+        <h4>农事类型</h4>
+        <ul>
+          <li><a href="#categories">翻地整地</a></li>
+          <li><a href="#categories">育苗移栽</a></li>
+          <li><a href="#categories">灌溉排水</a></li>
+          <li><a href="#categories">施肥养土</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h4>内容栏目</h4>
+        <ul>
+          <li><a href="#featured">精选短片</a></li>
+          <li><a href="#updates">最新更新</a></li>
+          <li><a href="#deepdive">深度解析</a></li>
+          <li><a href="#guide">观看指南</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h4>社区</h4>
+        <ul>
+          <li><a href="#comments">观众评论</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#news">相关资讯</a></li>
+          <li><a href="#ranking">本周榜单</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 耕了审子的肥田 · 内容为原创影像与示例条目，农事建议以本地实际情况为准</span>
+      <span>站内数据统计截至 2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var input = document.getElementById('siteSearch');
+  var btn = document.getElementById('searchBtn');
+  var fb = document.getElementById('searchFeedback');
+
+  function normalize(s){ return (s||'').toLowerCase().replace(/\s+/g,''); }
+
+  function clearMarks(){
+    document.querySelectorAll('[data-search-hit]').forEach(function(el){
+      el.style.outline = '';
+      el.style.outlineOffset = '';
+      el.removeAttribute('data-search-hit');
+    });
+  }
+
+  function collectTargets(){
+    var list = [];
+    document.querySelectorAll('#featured .card, #updates .update-item, #categories .cat-card, #faq .faq-item, #ranking .rank-item, #news .news-item, #related .rec-tags a').forEach(function(el){
+      list.push(el);
+    });
+    return list;
+  }
+
+  function doSearch(){
+    clearMarks();
+    var q = normalize(input.value);
+    if(!q){
+      fb.classList.remove('show');
+      fb.textContent = '';
+      return;
+    }
+    var targets = collectTargets();
+    var hits = [];
+    targets.forEach(function(el){
+      if(normalize(el.textContent).indexOf(q) !== -1){
+        hits.push(el);
+      }
+    });
+    if(hits.length === 0){
+      fb.classList.add('show');
+      fb.textContent = '没有找到与「' + input.value.trim() + '」相关的条目，试试「翻地」「育苗」「借牛」或「微耕机」。';
+      return;
+    }
+    fb.classList.add('show');
+    fb.textContent = '找到 ' + hits.length + ' 条与「' + input.value.trim() + '」相关的内容，已在下方用高亮标出。';
+    hits.forEach(function(el){
+      el.setAttribute('data-search-hit','1');
+      el.style.outline = '2px solid #4b7a3a';
+      el.style.outlineOffset = '2px';
+    });
+    var first = hits[0];
+    if(first && hits.length){
+      var rect = first.getBoundingClientRect();
+      var top = rect.top + window.pageYOffset - 120;
+      window.scrollTo({top: top, behavior:'smooth'});
+    }
+  }
+
+  if(btn){ btn.addEventListener('click', doSearch); }
+  if(input){
+    input.addEventListener('keydown', function(e){
+      if(e.key === 'Enter'){ e.preventDefault(); doSearch(); }
+    });
+  }
+})();
+</script>
+</body>
+              </html>
